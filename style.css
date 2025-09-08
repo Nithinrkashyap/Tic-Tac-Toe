@@ -1,0 +1,78 @@
+body {
+    background-color: cadetblue;
+}
+
+
+h1 {
+    text-align: center;
+    font-style: italic;
+    font-weight: bolder;
+}
+
+h2 {
+    text-shadow: 2px 2px 5px green;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+
+}
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(3, 200px);
+
+    grid-gap: 10px;
+}
+
+.box-items {
+    background-color: rgb(224, 224, 143);
+    width: 200px;
+    height: 200px;
+    border-radius: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 100px;
+    color: red;
+    font-family: sans-serif; */
+}
+
+#X {
+    font-size: 100px;
+    color: red;
+    font-family: sans-serif;
+}
+
+#O {
+    font-size: 100px;
+    color: black;
+    font-family: sans-serif;
+}
+
+button {
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 50px;
+    padding: 20px;
+
+}
+
+
+.winner_X {
+    background-color: blue;
+    opacity: 0.3;
+}
+
+
+.winner_O {
+    background-color: grey;
+    opacity: 0.3;
+}
